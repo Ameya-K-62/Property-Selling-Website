@@ -1,0 +1,45 @@
+*{
+    font-family: "Madimi One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+body{
+    background-image: url("5089528.jpg");
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+.navbar{
+    background-color: aqua;
+}
+
+.navbar > ul{
+    float:right;
+    list-style-type: none;
+}
+.navbar > ul  > li {
+    display: inline-block;
+    
+}
+.navbar >ul >li >a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    padding-right: 100px;
+    padding-top: 25px;
+    padding-bottom: 10px;
+    padding-left: 200px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.home-text{
+    font-size: 30px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:rgba(255, 255, 255, 0.904);
+    padding-top:250px ;
+    font-weight: bold;
+}
+
+

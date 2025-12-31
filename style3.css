@@ -1,0 +1,46 @@
+* {
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    background-color: aquamarine;
+}
+.starting-text h1{
+    color: blue;
+    padding-top: 150px ;
+    text-align: center;
+    font-size: 80px;
+}
+.starting-text p{
+    text-align: center;
+    font-size: 50px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+.prop-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,auto));
+    gap: 250px;
+    margin-top: 4.5rem;
+}
+
+    
+.prop-container button{
+    font-size: 30px;
+    color: white;
+    background-color: rgba(41, 88, 209, 0.63);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+.prop-container h1{
+    font-size: 40px;
+}
+.prop-container p{
+    font-size: 35px;
+}
+.prop-container a{
+    text-decoration: none;
+    color: white;
+}

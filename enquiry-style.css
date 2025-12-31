@@ -1,0 +1,49 @@
+* {
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(240, 32, 87);
+}
+.enq-form p{
+    padding-top: 130px;
+    padding-left: 480px;
+    font-size: 50px;
+}
+form{
+    display: grid;
+    padding-left:500px;
+    font-size: 35px;
+    width: 50px;
+}
+input{
+    width: 450px;
+    padding: 18px;
+    border-radius: 3px;
+    border: none;
+    background-color: white;
+    margin-top: 15px;
+    font-size: 35px;
+}
+.confirmation label{
+    margin-top: 25px;
+    font-size: 32px;
+    display: block;    
+}
+.enq-form button{
+    font-size: 30px;
+    color: white;
+    background-color: rgba(4, 255, 108, 0.63);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+    margin-left: 5px;
+    padding-left: 190px;
+    padding-right: 190px;
+    margin-top: 70px;
+}
+.enq-form h1{
+    padding-left: 500px;
+    font-size: 80px;
+    color: yellow;
+    padding-top: 100px;
+}
